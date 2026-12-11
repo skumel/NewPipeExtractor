@@ -1,6 +1,8 @@
 package org.schabi.newpipe.extractor;
 
 import org.schabi.newpipe.extractor.services.bandcamp.BandcampService;
+import org.schabi.newpipe.extractor.services.internet_archive.InternetArchiveService;
+import org.schabi.newpipe.extractor.services.jworg.JwOrgService;
 import org.schabi.newpipe.extractor.services.media_ccc.MediaCCCService;
 import org.schabi.newpipe.extractor.services.peertube.PeertubeService;
 import org.schabi.newpipe.extractor.services.soundcloud.SoundcloudService;
@@ -40,13 +42,15 @@ public final class ServiceList {
     public static final MediaCCCService MediaCCC = new MediaCCCService(2);
     public static final PeertubeService PeerTube = new PeertubeService(3);
     public static final BandcampService Bandcamp = new BandcampService(4);
+    public static final InternetArchiveService InternetArchive = new InternetArchiveService(5);
+    public static final JwOrgService JwOrg = new JwOrgService(6);
 
     /**
      * When creating a new service, put this service in the end of this list,
      * and give it the next free id.
      */
     private static final List<StreamingService> SERVICES = List.of(
-            YouTube, SoundCloud, MediaCCC, PeerTube, Bandcamp);
+            YouTube, SoundCloud, MediaCCC, PeerTube, Bandcamp, InternetArchive, JwOrg);
 
     /**
      * Get all the supported services.
